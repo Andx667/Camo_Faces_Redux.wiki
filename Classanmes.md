@@ -1,5 +1,3 @@
-# Classnames
-
 ## Inventory Items
 
 Bundeswehr Camouflage Item - `cfr_items_BW_Facepaint`
