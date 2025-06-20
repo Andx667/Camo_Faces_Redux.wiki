@@ -1,22 +1,29 @@
 # Supported Faces
 
-African
+All of the following Faces can be camouflaged.
+
+## African
 
 * Williams
 * Hasan
 * Jesus
 
-Asian
+## Asian
 
 * Ximi
 * Jeong
 * Tung
 
-Greek
+## Greek
 
-Persian
+## Persian
 
-White
+## White
 
-
+* Bayh
+* Burr
+* Coburn
+* Collins
+* Campbell
+* Dayton
 
