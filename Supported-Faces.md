@@ -37,10 +37,18 @@ All of the following Faces can be camouflaged.
 * Dayton
 * Dorgan
 * Halliwell
+* Johnson
+* Martinez
+* Kirby
+* Reed
+* Santorum
+* Smith
+* Snowe
 * Kelly
 * O'Connor
 * Byrne
 * O'Brien
 * Walsh
 * O'Sullivan
+
 
