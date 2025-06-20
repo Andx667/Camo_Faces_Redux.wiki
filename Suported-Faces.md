@@ -1,5 +1,3 @@
-# Supported Faces
-
 All of the following Faces can be camouflaged.
 
 ## African
