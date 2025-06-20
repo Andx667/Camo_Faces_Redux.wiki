@@ -14,7 +14,18 @@ All of the following Faces can be camouflaged.
 
 ## Greek
 
+* Athanasiadis
+* Baros
+* Constantinou
+* Costas
+* Doukas
+
 ## Persian
+
+* Bahadur
+* Jalali
+* Sabet
+
 
 ## White
 
