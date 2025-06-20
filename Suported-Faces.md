@@ -24,4 +24,12 @@ All of the following Faces can be camouflaged.
 * Collins
 * Campbell
 * Dayton
+* Dorgan
+* Halliwell
+* Kelly
+* O'Connor
+* Byrne
+* O'Brien
+* Walsh
+* O'Sullivan
 
